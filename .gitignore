@@ -1,0 +1,5 @@
+Artwork/
+*.exe
+*.dll
+*.pdb
+*.tmp
